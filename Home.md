@@ -1,1 +1,1 @@
-Welcome to the Dissy-Discord wiki!
+Welcome to the Dissy-Discord wiki! We Eat Shit All Day Every Day
